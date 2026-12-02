@@ -1,3 +1,3 @@
-# erst_dev_adblocker — приватная политика
+# erridyum_adblocker — приватная политика
 
-Публичная политика: https://erstdev.github.io/erst_dev_adblocker_privacy/
+Публичная политика: https://erridyum.github.io/erridyum_adblocker_privacy/
